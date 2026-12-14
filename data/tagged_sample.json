@@ -1,0 +1,302 @@
+[
+  {
+    "id": "T-1001",
+    "created": "2026-11-30T10:05:00Z",
+    "customer": "Asha",
+    "subject": "Charged twice for my order",
+    "body": "I was charged two times for one order. Please refund one.",
+    "tag": "billing",
+    "priority": "low",
+    "needs_review": false
+  },
+  {
+    "id": "T-1002",
+    "created": "2026-12-01T08:40:00Z",
+    "customer": "Ben",
+    "subject": "Parcel damaged",
+    "body": "The box arrived crushed and the kettle is dented.",
+    "tag": "delivery",
+    "priority": "urgent",
+    "needs_review": false
+  },
+  {
+    "id": "T-1003",
+    "created": "2026-12-02T14:12:00Z",
+    "customer": "Chen",
+    "subject": "Delete my account",
+    "body": "I want my account and data deleted.",
+    "tag": "account",
+    "priority": "high",
+    "needs_review": false
+  },
+  {
+    "id": "T-1004",
+    "created": "2026-12-03T19:30:00Z",
+    "customer": "Divya",
+    "subject": "Kettle stopped working",
+    "body": "The kettle stopped heating after two weeks.",
+    "tag": "product",
+    "priority": "medium",
+    "needs_review": false
+  },
+  {
+    "id": "T-1005",
+    "created": "2026-12-05T11:00:00Z",
+    "customer": "Emma",
+    "subject": "Invoice has wrong address",
+    "body": "My invoice shows my old address. I need it for my company.",
+    "tag": "billing",
+    "priority": "low",
+    "needs_review": false
+  },
+  {
+    "id": "T-1006",
+    "created": "2026-12-06T22:15:00Z",
+    "customer": "Farid",
+    "subject": "Wrong item delivered",
+    "body": "I ordered a red teapot and got a blue one.",
+    "tag": "delivery",
+    "priority": "urgent",
+    "needs_review": false
+  },
+  {
+    "id": "T-1007",
+    "created": "2026-12-07T00:20:00Z",
+    "customer": "Grace",
+    "subject": "Cannot log in",
+    "body": "The password reset email never comes.",
+    "tag": "other",
+    "priority": "high",
+    "needs_review": true
+  },
+  {
+    "id": "T-1008",
+    "created": "2026-12-07T09:15:00Z",
+    "customer": "Hari",
+    "subject": "Is this pan oven safe?",
+    "body": "Can the steel pan go in the oven at 220 C?",
+    "tag": "product",
+    "priority": "medium",
+    "needs_review": false
+  },
+  {
+    "id": "T-1009",
+    "created": "2026-12-07T16:45:00Z",
+    "customer": "Ines",
+    "subject": "Coupon did not work",
+    "body": "The 10% coupon was not applied at checkout.",
+    "tag": "billing",
+    "priority": "low",
+    "needs_review": false
+  },
+  {
+    "id": "T-1010",
+    "created": "2026-12-08T10:30:00Z",
+    "customer": "Jon",
+    "subject": "Order not arrived",
+    "body": "My order is 6 days late. Where is it?",
+    "tag": "delivery",
+    "priority": "urgent",
+    "needs_review": false
+  },
+  {
+    "id": "T-1011",
+    "created": "2026-12-08T13:05:00Z",
+    "customer": "Kiran",
+    "subject": "Change my email",
+    "body": "Please change my account email.",
+    "tag": "account",
+    "priority": "high",
+    "needs_review": false
+  },
+  {
+    "id": "T-1012",
+    "created": "2026-12-09T09:50:00Z",
+    "customer": "Lena",
+    "subject": "URGENT: charged twice",
+    "body": "You charged my card twice. Fix it today please.",
+    "tag": "billing",
+    "priority": "urgent",
+    "needs_review": false
+  },
+  {
+    "id": "T-1013",
+    "created": "2026-12-09T17:25:00Z",
+    "customer": "Mo",
+    "subject": "Charged twice for my order",
+    "body": "I was charged two times for one order. Please refund one.",
+    "tag": "billing",
+    "priority": "low",
+    "needs_review": false
+  },
+  {
+    "id": "T-1014",
+    "created": "2026-12-10T08:10:00Z",
+    "customer": "Nina",
+    "subject": "Parcel damaged",
+    "body": "The box arrived crushed and the kettle is dented.",
+    "tag": "billing",
+    "priority": "urgent",
+    "needs_review": false
+  },
+  {
+    "id": "T-1015",
+    "created": "2026-12-10T12:00:00Z",
+    "customer": "Omar",
+    "subject": "Delete my account",
+    "body": "I want my account and data deleted.",
+    "tag": "account",
+    "priority": "high",
+    "needs_review": false
+  },
+  {
+    "id": "T-1016",
+    "created": "2026-12-11T15:35:00Z",
+    "customer": "Priya",
+    "subject": "Kettle stopped working",
+    "body": "The kettle stopped heating after two weeks.",
+    "tag": "product",
+    "priority": "medium",
+    "needs_review": false
+  },
+  {
+    "id": "T-1017",
+    "created": "2026-12-11T20:05:00Z",
+    "customer": "Raj",
+    "subject": "Invoice has wrong address",
+    "body": "My invoice shows my old address. I need it for my company.",
+    "tag": "billing",
+    "priority": "low",
+    "needs_review": false
+  },
+  {
+    "id": "T-1018",
+    "created": "2026-12-12T10:40:00Z",
+    "customer": "Sara",
+    "subject": "Wrong item delivered",
+    "body": "I ordered a red teapot and got a blue one.",
+    "tag": "delivery",
+    "priority": "high",
+    "needs_review": false
+  },
+  {
+    "id": "T-1019",
+    "created": "2026-12-12T18:55:00Z",
+    "customer": "Tom",
+    "subject": "Cannot log in",
+    "body": "The password reset email never comes.",
+    "tag": "account",
+    "priority": "high",
+    "needs_review": false
+  },
+  {
+    "id": "T-1020",
+    "created": "2026-12-13T09:00:00Z",
+    "customer": "Uma",
+    "subject": "Is this pan oven safe?",
+    "body": "Can the steel pan go in the oven at 220 C?",
+    "tag": "other",
+    "priority": "medium",
+    "needs_review": true
+  },
+  {
+    "id": "T-1021",
+    "created": "2026-12-13T23:30:00Z",
+    "customer": "Vik",
+    "subject": "Coupon did not work",
+    "body": "The 10% coupon was not applied at checkout.",
+    "tag": "billing",
+    "priority": "low",
+    "needs_review": false
+  },
+  {
+    "id": "T-1022",
+    "created": "2026-12-14T00:10:00Z",
+    "customer": "Wen",
+    "subject": "Order not arrived",
+    "body": "My order is 6 days late. Where is it?",
+    "tag": "delivery",
+    "priority": "urgent",
+    "needs_review": false
+  },
+  {
+    "id": "T-1023",
+    "created": "2026-12-14T11:20:00Z",
+    "customer": "Yara",
+    "subject": "Change my email",
+    "body": "Please change my account email.",
+    "tag": "account",
+    "priority": "high",
+    "needs_review": false
+  },
+  {
+    "id": "T-1024",
+    "created": "2026-12-15T09:45:00Z",
+    "customer": "Zoe",
+    "subject": "Lid does not fit",
+    "body": "The lid of the pot does not close properly.",
+    "tag": "product",
+    "priority": "high",
+    "needs_review": false
+  },
+  {
+    "id": "T-1025",
+    "created": "2026-12-16T14:30:00Z",
+    "customer": "Arjun",
+    "subject": "Charged twice for my order",
+    "body": "I was charged two times for one order. Please refund one.",
+    "tag": "billing",
+    "priority": "low",
+    "needs_review": false
+  },
+  {
+    "id": "T-1026",
+    "created": "2026-12-17T10:00:00Z",
+    "customer": "Bea",
+    "subject": "Parcel damaged",
+    "body": "The box arrived crushed and the kettle is dented.",
+    "tag": "delivery",
+    "priority": "urgent",
+    "needs_review": false
+  },
+  {
+    "id": "T-1027",
+    "created": "2026-12-18T16:20:00Z",
+    "customer": "Carl",
+    "subject": "Delete my account",
+    "body": "I want my account and data deleted.",
+    "tag": "account",
+    "priority": "high",
+    "needs_review": false
+  },
+  {
+    "id": "T-1028",
+    "created": "2026-12-19T12:45:00Z",
+    "customer": "Dev",
+    "subject": "Kettle stopped working",
+    "body": "The kettle stopped heating after two weeks.",
+    "tag": "product",
+    "priority": "medium",
+    "needs_review": false
+  },
+  {
+    "id": "T-1029",
+    "created": "2026-12-20T08:30:00Z",
+    "customer": "Eli",
+    "subject": "Invoice has wrong address",
+    "body": "My invoice shows my old address. I need it for my company.",
+    "tag": "billing",
+    "priority": "low",
+    "needs_review": false
+  },
+  {
+    "id": "T-1030",
+    "created": "2026-12-20T21:10:00Z",
+    "customer": "Fay",
+    "subject": "Wrong item delivered",
+    "body": "I ordered a red teapot and got a blue one.",
+    "tag": "delivery",
+    "priority": "urgent",
+    "needs_review": false
+  }
+]

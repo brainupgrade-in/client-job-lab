@@ -1,0 +1,15 @@
+[project]
+name = "client-job"
+version = "0.1.0"
+description = "Your first client job: spec, build with an agent, test, pull request"
+requires-python = ">=3.11,<3.13"
+dependencies = []
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
