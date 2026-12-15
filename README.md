@@ -7,8 +7,9 @@ way a real freelance or business job runs:
 2. **Build it with a coding agent, test it, open a pull request** (Lab 3.2)
 3. **Fix the client's bugs, with a test for each one** (Lab 3.3): `jobs/3.3-bug-report.md`
 
-Everything is installed. No API key is needed: the AI model's replies are saved in
-`data/model_replies.json`.
+Everything is installed. The tool itself needs no API key: the AI model's replies are saved in
+`data/model_replies.json`. The coding agent (OpenCode) uses the class AI model with your own
+key, saved as the Codespaces secret `CLASS_LLM_KEY` (see assignment 3.1).
 
 ## Files
 

@@ -1,13 +1,15 @@
 {
   "$schema": "https://opencode.ai/config.json",
-  "providers": {
+  "provider": {
     "class": {
+      "npm": "@ai-sdk/openai-compatible",
       "name": "Class gateway",
-      "package": "@ai-sdk/openai-compatible",
-      "env": ["CLASS_LLM_KEY"],
-      "settings": { "baseURL": "https://api.gheware-ai.com/v1" },
+      "options": {
+        "baseURL": "https://api.gheware-ai.com/v1",
+        "apiKey": "{env:CLASS_LLM_KEY}"
+      },
       "models": {
-        "qwen36-35b-a3b-lab": { "name": "Class model (DeepSeek V4.1 Flash)" }
+        "qwen36-35b-a3b-lab": { "name": "Class model (DeepSeek V4.1 Flash)", "tool_call": true }
       }
     }
   },
